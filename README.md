@@ -1,10 +1,10 @@
 # Job Hunt Board
 
-A kanban board for the job hunt. Drag applications between Applied, Interview, Offer and Rejected, keep notes, links and priorities, and watch your pipeline stats update live.
-
-![Job Hunt Board in action](docs/screenshot.png)
+A kanban board for the job hunt. Drag applications between Applied, Interview, Offer and Rejected, keep notes and links, and watch the pipeline stats update.
 
 **Live demo:** https://malakmo7amed309.github.io/job-hunt-board/
+
+![Screenshot](docs/screenshot.png)
 
 ## Standout feature
 
